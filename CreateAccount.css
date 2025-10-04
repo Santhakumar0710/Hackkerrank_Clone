@@ -1,0 +1,407 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+nav{
+    position: fixed;
+    right: 0px;
+    left: 0px;
+    top: 0px;
+    background-color: white;padding: 10px;
+    z-index: 30;
+}
+
+#navcon{
+    display: flex;
+    padding: 15px;
+}
+
+#navimg{
+    flex-shrink: 1;     
+    flex-grow: 0;       
+    max-width: 300px;
+    margin: 0px 10px;   
+    /* border: 1px solid black; */
+}
+
+#navimg img {
+    width: 100%;
+    max-width: 300px;  
+    height: auto;
+    /* border: 2px solid; */
+}
+
+
+
+#navelement1{
+    width: 100%;
+}
+#ul1{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 10px;
+    width: 550px;
+}
+
+#ul2{
+    display: flex;
+    justify-content: space-between;
+    width: 330px;
+    /* border: 2px solid; */
+}
+
+#ul2>li>.i2{
+    border: 2px solid grey;
+    padding: 5px;
+    position: relative;
+    bottom: 0px; 
+    border-radius: 4px;  
+}
+
+.i2:hover{
+    background-color: #E4FFEC;
+    border: 2px solid  #19AA59;
+    box-shadow: 0px 0px 2px 2px #40e8b3;
+}
+
+#ul2>li>.i3{
+    background-color: black;
+    color: white;
+    padding: 5px;
+    position: relative;
+    bottom: 0px; 
+    border-radius: 4px;  
+}
+
+#ul2>li>.i3:hover,
+#mul2>.i3{
+    background-color: #19AA59;
+}
+
+
+#ul2>li>.i1{
+    padding: 5px;
+    position: relative; 
+    border-radius: 4px; 
+}
+.i1:hover{
+    background-color: #E4FFEC;
+    color:  #19AA59;
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+  /* left:0px; */
+  /* right: 50px; */
+  /* top: 100%; */
+  left: 70;
+  background-color: white;
+  border: 1px solid #ddd;
+  padding: 20px;
+  width: 500px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  gap: 0px;
+}
+
+#dpro:hover .dropdown {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.dropdown h4 {
+  margin-top: 0;
+  font-size: 14px;
+  color: gray;
+}
+
+/* Dropdown links */
+.dropdown a {
+  display: block;
+  margin: 5px 0;
+  font-size: 14px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  padding: 10px;
+}
+
+.dropdown a span {
+  display: block;
+  font-weight: normal;
+  font-size: 12px;
+  color: gray;
+}
+
+.dproho a:hover{
+    background-color: rgba(54, 54, 54,0.3);
+}
+
+#mobilenav{
+    display: none;
+    justify-content: space-between;
+
+}
+
+.hamburger{
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.hamburger div{
+    height: 3px;
+    width: 25px;
+    background-color: black;
+}
+
+.mobile-menu{
+    display: none;
+    flex-direction: column;
+    position:relative;
+    /* position: absolute; */
+    /* border: 2px solid; */
+    right: 5px;
+    padding: 10px;
+}
+
+@media (max-width:980px){
+    .mobile-menu{
+        display: none;
+    }
+}
+
+#mul2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#mul2>a{
+    text-decoration: none;
+    padding: 10px;
+}
+
+#mul>li{
+    margin-top: 20px;
+}
+
+#rq{
+    width: 100%;
+    text-align: center;
+}
+#mul2>#login{
+    border: 1px solid rgb(199, 197, 197);
+    border-radius: 3px;
+    padding: 10px;
+    width: 100%;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#mul2>#create_free{
+    color: white;
+    background-color: black;
+    width: 100%;
+    text-align: center;
+    border-radius: 3px;
+}
+
+#mul2>#create_free:hover{
+    background-color: #19AA59;
+}
+
+li>a{
+    text-decoration: none;
+    color: black;
+}
+
+@media (max-width:950px){
+    #navcon{
+        display: none;
+    }
+    #mobilenav{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        padding: 20px;
+    }
+    .hamburger{
+        display: flex; 
+    }
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+  /* left:0px; */
+  /* right: 50px; */
+  /* top: 100%; */
+  left: 70;
+  background-color: white;
+  border: 1px solid #ddd;
+  padding: 20px;
+  width: 500px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  gap: 0px;
+}
+
+#dpro:hover .dropdown {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.dropdown h4 {
+  margin-top: 0;
+  font-size: 14px;
+  color: gray;
+}
+
+/* Dropdown links */
+.dropdown a {
+  display: block;
+  margin: 5px 0;
+  font-size: 14px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  padding: 10px;
+}
+
+.dropdown a span {
+  display: block;
+  font-weight: normal;
+  font-size: 12px;
+  color: gray;
+}
+
+.dproho a:hover{
+    background-color: rgba(54, 54, 54,0.3);
+}
+
+#para>p{
+    text-align: center;
+    font-size: 70px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+#para>#p1{
+    margin-top: 30px;
+    border: 0;
+
+}
+#p2{
+    border: 0;
+}
+
+#content>p{
+    
+    color: gray;
+    text-align:center;
+    font-size: 20px;
+}
+#content>#content1{
+    margin-top: 20px;
+}
+
+#user{
+    margin-top: 40px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+    
+}
+#user>#i4{
+    position: relative;
+    right: 30px;
+    border: 2px solid;
+    color: white;
+    background-color: black;
+    padding: 15px;
+    border-radius: 5px;
+    width: 180px;
+    text-decoration: none;
+    z-index: 20;
+}
+#user>#i5{
+    position: relative;
+    left: 30px;
+    border: 2px solid grey;
+    background-color: white;
+    padding: 15px;
+    border-radius: 5px;
+    width: 180px; 
+    color: black;
+    text-decoration: none;
+     
+}
+.pricing-section{
+    margin-top: 90px;
+}
+
+#logo{
+    margin-top: 20px;
+}
+
+#hdesc{
+    margin-top: 90px;
+    font-size: 50px;
+    max-width: 500px;
+}
+
+#desc{
+    margin-top: 35px;
+}
+
+.con{
+    background-color: #FBFBFB;
+    max-width: 550px;
+    margin-top: 40px;
+    display: flex;
+    padding: 20px;
+    /* margin-left: 0; */
+    justify-content: space-between;
+}
+
+.con:hover{
+    cursor: pointer;
+}
+
+.coni{
+    display: flex;
+    margin-left: 0;
+}
+
+#ca{
+    background-color: #10843E;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    width: 150px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 80px;
+}
+
+#ca:hover{
+    box-shadow: 0px 0px 0   px 5px #D1FADC;
+}
+
+#ft{
+    text-decoration: none;
+    color: #10843E;
+    background-color: #D1FADC;
+    height: 25px;
+    padding: 5px;
+    border-radius: 20px;
+    font-size: 12px;
+}

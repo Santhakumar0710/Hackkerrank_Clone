@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing</title>
+    <link rel="stylesheet" href="./Pricing.css">
+</head>
+<body>
+
+    <nav>
+        <div id="navcon">
+            <a href="./index.html" id="navimg"><img src="https://cdn.prod.website-files.com/66b6d7fd4d3e9cef94717176/6765dc51a13e31531996cef3_logo-dark.svg" alt=""></a>
+            <div id="navelement1">
+                <ul type="none" id="ul1">
+                    <li class="cl" id="dpro">Product
+                        <div class="dropdown">
+                            <div class="dproho">
+                                <h4 class="proc">Products</h4>
+                                <a href="#">Screen <span>Save time and accelerate your hiring</span></a>
+                                <a href="#">Interview <span>Conduct stellar technical interviews</span></a>
+                                <a href="#">Engage <span>Promote your tech brand</span></a>
+                                <a href="#">SkillUp <span>Mobilize your tech talent</span></a>
+                            </div>
+                            <div class="dproho">
+                                <h4 class="proc">Features</h4>
+                                <a href="#">Certified Assessments <span>Launch standardized, role-based tests in minutes</span></a>
+                                <a href="#">Plagiarism Detection <span>Ensure fairness with AI-powered plagiarism detection</span></a>
+                                <a href="#">Real-World Questions <span>Assess technical hires with real-world coding questions</span></a>
+                                <a href="#">Integrations <span>Seamlessly connect with your favorite tools</span></a>
+                            </div>
+                        </div> 
+                    </li>
+                    <li class="cl" id="dpro">Solutions
+                        <div class="dropdown">
+                            <div class="dproho">
+                                <h4>What We Do</h4>
+                                <a href="">Set Up Your Skills Strategy</a>
+                                <a href="">Showcase Your Tech Brand</a>
+                                <a href="">Optimize Your Hiring Process</a>
+                                <a href="">Mobilize Your Internal Talent</a>
+                                <a href="">AI Data Services</a>
+                            </div>
+                            <div class="dproho">
+                                <h4>Use Cases</h4>
+                                <a href="">Remote Hiring</a>
+                                <a href="">University Hiring</a>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="cl" id="dpro">Resources
+                       <div class="dropdown">
+                            <div class="dproho">
+                                <h4 class="proc">Learn</h4>
+                                <a href="#">Blog <span>Hiring best practices and industry insights</span></a>
+                                <a href="#">Roles Directory <span>Explore the definitive directory of tech roles</span></a>
+                                <a href="#">Resource Library<span>Guides, datasheets, and data-driven content</span></a>
+                                <a href="#">Customer Stories <span>How leading companies use HackerRank</span></a>
+                                <a href="#">Developer Skills Report <span>Key trends and forecasts for 2025</span></a>
+                            </div>
+                            <div class="dproho">
+                                <h4 class="proc">Product Help</h4>
+                                <a href="#">Responsible AI <span>Learn more about how we work with AI</span></a>
+                                <a href="#">What's New<span>Get the latest product news and updates</span></a>
+                                <a href="#">Partners<span>Learn more about the HackerRank Partner Network</span></a>
+                                <a href="#">Support <span>Everything you need to know to get started</span></a>
+                            </div>
+                        </div>  
+                    </li>
+                    <li><a href="" class="element">Pricing</a></li>
+                    <li><a href="" class="element">For Developers</a></li>
+                </ul>
+            </div>
+            <div>
+                <ul type="none" id="ul2">
+                    <li><a href="./LogIn.html" class="i1">Log In</a></li>
+                    <li><a href="./RequestADemo.html" class="i2">Required Demo</a></li>
+                    <li><a href="./CreateAccount.html" class="i3">Create a free Account</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="mobilenav">
+            <img src="https://cdn.prod.website-files.com/66b6d7fd4d3e9cef94717176/6765dc51a13e31531996cef3_logo-dark.svg" alt="">
+            <div class="hamburger" onclick="toggleMenu()">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+        </div>
+
+        <div class="mobile-menu" id="mobileMenu" >
+            <ul type="none" id="mul">
+                <li><a href="" id="mul11">Product</a></li>
+                <li><a href="">Solutions</a></li>
+                <li><a href="">Resources</a></li>
+                <li><a href="">Pricing</a></li>
+                <li id="mul2">
+                    <a href="" class="i1" id="rq">Log in</a>
+                    <a href="" class="i2" id="login">Request Demo</a>
+                    <a href="" class="i3" id="create_free">Create a Free Account</a>
+                </li>
+            </ul>
+        </div>
+
+         <script>
+            function toggleMenu() {
+            const menu = document.getElementById("mobileMenu");
+            menu.style.display = menu.style.display === "flex" ? "none" : "flex";
+            }
+        </script>
+
+    </nav>
+    <!-- Body of webpage -->
+  <section class="pricing-section">
+    <h1>Choose a plan that works for you</h1>
+    <p class="subtitle">From interns to experienced hires, evaluate skills for any developer role including: software engineer, back-end, front-end, DevOps, data scientist, and QA/SDET.</p>
+
+    <!-- Toggle -->
+    <div class="toggle">
+      <button class="btn">Monthly</button>
+      <button class="btn active">Annual <span class="tag">2 months free</span></button>
+    </div>
+
+    <!-- Pricing Cards -->
+    <div class="pricing-cards">
+      <!-- Starter -->
+      <div class="card">
+        <h3>Starter</h3>
+        <h2>$165<span>/mo</span></h2>
+        <p class="billing">$1,990 billed annually</p>
+        <ul>
+          <li>1 user</li>
+          <li>Access to Screen + Interview</li>
+          <li>Advanced plagiarism detection</li>
+          <li>Leaked question protection</li>
+          <li>Multi-file project questions</li>
+          <li>2000+ questions</li>
+          <li>120 attempts per year</li>
+          <li>$20 per additional attempt</li>
+        </ul>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+
+      <!-- Pro -->
+      <div class="card highlight">
+        <h3>Pro</h3>
+        <h2>$375<span>/mo</span></h2>
+        <p class="billing">$4,490 billed annually</p>
+        <ul>
+          <li>Everything in Starter plus:</li>
+          <li>Unlimited users</li>
+          <li><strong>Advanced AI features:</strong> AI IDE, Proctoring & Scorecard Assist</li>
+          <li>Integrations: ATS, Google & Outlook</li>
+          <li>4000+ questions</li>
+          <li>300 attempts per year</li>
+          <li>$20 per additional attempt</li>
+          <li>Pre-purchase additional attempts (annual plan only)</li>
+        </ul>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+
+      <!-- Enterprise -->
+      <div class="card">
+        <h3>Enterprise</h3>
+        <h2>Custom Pricing</h2>
+        <ul>
+          <li>Custom users and attempts</li>
+          <li>Certified assessments</li>
+          <li>40+ integrations</li>
+          <li>Full library of 7500+ questions</li>
+          <li>Advanced user roles</li>
+          <li>Test up to 100k candidates</li>
+          <li>Dedicated account manager</li>
+          <li>Access to Professional Services</li>
+          <li>SSO/SCIM</li>
+          <li>Premium support</li>
+        </ul>
+        <button class="buy-btn">Contact Us</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <h2>Frequently asked questions</h2>
+    <div class="faq-item">
+      <p>What are attempts?</p>
+    </div>
+    <div class="faq-item">
+      <p>What questions are included?</p>
+    </div>
+    <div class="faq-item">
+      <p>What is Screen?</p>
+    </div>
+  </section>
+  <!-- End of  -->
+
+   <Footer>
+       
+        <div id="footmain">
+            <div class="mainitems">
+                <a href=""><h3>Products</h3></a>
+                <a href=""><p>Screen</p></a>
+                <a href=""><p>Interview</p></a>
+                <a href=""><p>Engage</p></a>
+                <a href=""><p>SkillUp</p></a>
+                <a href=""><p>Certified Assessments</p></a>
+                <a href=""><p>Plagiarism Detection</p></a>
+                <a href=""><p>Real-world Questions</p></a>
+            </div>
+            <div class="mainitems">
+                <a href=""><h4>Solutions</h4></a>
+                <a href=""><p>Set up your skills strategy</p></a>
+                <a href=""><p>Showcase your tech brand</p></a>
+                <a href=""><p>Optimize your hiring process</p></a>
+                <a href=""><p>Mobilize your internal talent</p></a>
+            </div>
+            <div class="mainitems">
+                <a href=""><h4>Resources</h4></a>
+                <a href=""><p>Blog</p></a>
+                <a href=""><p>Customer Stories</p></a>
+                <a href=""><p>Roles Directory</p></a>
+                <a href=""><p>Partners</p></a>
+                <a href=""><p>Integrations</p></a>
+                <a href=""><p>What's new</p></a>
+                <a href=""><p>Writing</p></a>
+            </div>
+            <div class="mainitems">
+                <a href=""><h3>About us</h3></a>
+                <a href=""><p>Careers</p></a>
+                <a href=""><p>Status</p></a>
+                <a href=""><p>Trust</p></a>
+            </div>
+            <div class="mainitems">
+                <a href=""><h3>Get Started</h3></a>
+                <a href=""><p>Pricing</p></a>
+                <a href=""><p>Free Trail</p></a>
+                <a href=""><p>Request a Demo</p></a>
+                <a href=""><p>Product Support</p></a>
+                <a href=""><p>For Developers</p></a>
+            </div>
+        </div>
+        <div class="f_last">
+            <img src="https://cdn.prod.website-files.com/66b6d7fd4d3e9cef94717176/670ee06a416476e6459b791a_LogoDark.svg" loading="lazy" width="120" alt="" class="homefooter_logo" id="f_image">
+            <div class=".sm_logo">
+            <a href="https://www.facebook.com/hackerrank/" target="_blank" class="icon_f"><i class="fa-brands fa-facebook" ></i></a>
+            <a href="https://www.instagram.com/hackerrank/"  target="_blank" class="icon_f"><i class="fa-brands fa-linkedin" ></i></a>
+            <a href="https://x.com/hackerrank?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor" target="_blank" class="icon_f"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://www.linkedin.com/company/hackerrank/?originalSubdomain=in" target="_blank" class="icon_f"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="f_last">
+            <p >&copy; HackerRank 2025 All Rights Reserved.</p>
+            <p >Privacy Policy &emsp; Terms of Service</p>
+        </div>
+    </Footer>
+</body>
+</html>
